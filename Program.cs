@@ -134,7 +134,11 @@ sealed class Game
             Console.Write("\n> "); var input = Console.ReadLine(); if (input is null) break;
             var parts = input.Trim().Split(' ', 2, StringSplitOptions.RemoveEmptyEntries); if (parts.Length == 0) continue;
             var verb = parts[0].ToUpperInvariant(); var arg = parts.Length > 1 ? parts[1].Trim() : "";
-            if (verb == "QUIT") { running = false; Console.WriteLine("You leave the dungeon."); break; }
+            if (verb == "QUIT")
+            {
+                if (arg.Length > 0) { Console.WriteLine("QUIT takes no arguments."); continue; }
+                running = false; Console.WriteLine("You leave the dungeon."); break;
+            }
             if (verb == "HELP") { Help(); continue; }
             if (!commands.TryGetValue(verb, out var command)) { Console.WriteLine("Unknown command. Type HELP for the command list."); continue; }
             var args = arg.Length == 0 ? Array.Empty<string>() : new[] { arg };
