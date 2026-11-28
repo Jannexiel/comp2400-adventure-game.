@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Adventure Game: build",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "AdventureGame.csproj"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Adventure Game: run",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["run", "--project", "AdventureGame.csproj"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}
