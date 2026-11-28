@@ -20,8 +20,11 @@ dotnet run --project .\AdventureGame.csproj
 ## Commands
 
 `GO <direction>`, `LOOK`, `TAKE <object>`, `DROP <object>`, `USE <object>`, `OPEN <object>`, `INTERACT <object>`, `INVENTORY`, and `QUIT`.
-
 Commands are case-insensitive. Type `HELP` in the game for a reminder.
+
+## Goblin walkthrough
+
+In the Armory, use `INTERACT LEVER` and then `GO EAST` to enter the Goblin Den. Try `GO EAST` once and the Goblin wounds you. Return with `GO WEST` to the Armory and use `USE POTION`. Go `GO EAST` back to the Den, use `USE WEAPON` there, then `GO EAST` to clear the passage.
 
 ## Visual Studio Code
 
